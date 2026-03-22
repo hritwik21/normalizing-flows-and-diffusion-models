@@ -1,0 +1,6 @@
+jax
+jaxlib
+numpy
+pandas
+matplotlib
+optax
